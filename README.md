@@ -259,3 +259,25 @@ To run the correctness tests, simply use `pytest`:
 ```bash
 pytest -v tests/test_correctness_cpu.py
 ```
+
+## Citation
+
+If you use `tsdistances` in your research, please cite our paper published in ACM Transactions on Mathematical Software:
+
+> Alberto Azzari, Andrea Cracco, Francesco Masillo, and Pietro Sala. 2026. Algorithm 1061: tsdistances: A High-Performance Python Library for Time Series Distances with GPU Support. *ACM Trans. Math. Softw.* 52, 1 (March 2026), 1–21. https://doi.org/10.1145/3802579
+
+```bibtex
+@article{azzari2026tsdistances,
+  author    = {Azzari, Alberto and Cracco, Andrea and Masillo, Francesco and Sala, Pietro},
+  title     = {Algorithm 1061: {tsdistances}: A High-Performance {Python} Library for Time Series Distances with {GPU} Support},
+  journal   = {ACM Transactions on Mathematical Software},
+  volume    = {52},
+  number    = {1},
+  pages     = {1--21},
+  year      = {2026},
+  month     = mar,
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3802579},
+  url       = {https://doi.org/10.1145/3802579}
+}
+```
